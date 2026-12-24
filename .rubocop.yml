@@ -7,3 +7,6 @@ Discourse/NoAddReferenceOrAliasesActiveRecordMigration:
 
 Discourse/NoResetColumnInformationInMigrations:
   Enabled: true
+
+Discourse/RequestSpecStructure:
+  Enabled: true
